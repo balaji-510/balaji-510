@@ -32,7 +32,7 @@
 - Email: [balajiguduru828@gmail.com](mailto:balajiguduru828@gmail.com)
 
 ### ⚡ Fun Fact
-- I’ve solved **500+ coding problems** for fun and represented my district in **Kabaddi** & **Cricket tournaments**.
+- I’ve solved **500+ coding problems** for fun and represented my district in **Taekwondo tournaments**.
 
 ---
 
